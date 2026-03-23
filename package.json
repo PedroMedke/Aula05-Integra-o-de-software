@@ -1,0 +1,13 @@
+{
+  "name": "tf-23-03",
+  "version": "1.0.0",
+  "description": "Projeto de integração de software",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "command": "node commands.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
